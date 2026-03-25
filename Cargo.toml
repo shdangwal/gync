@@ -1,0 +1,10 @@
+[package]
+name = "gync"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight git sync utility for automated periodic commits and pushes."
+license = "MIT"
+repository = "https://github.com/shdangwal/gync"
+readme = "README.md"
+
+[dependencies]
